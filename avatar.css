@@ -1,0 +1,70 @@
+/* My Avatar Styling */
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color:firebrick;
+    background-color: rgb(77, 113, 186);
+    padding: 12px;
+
+
+}
+H1{
+    text-align: center;
+    margin: 0;
+    font-size: 40px;
+}
+h3, h2{
+    text-align: left;
+    font-size: 24;
+    color:blue;
+
+}
+/* for an ID tag:*/
+#top{
+    background-color: yellow;
+    scroll-margin-top: 20px;
+    border: 8px solid rgb(153, 153, 65);
+    text-align: center;
+}
+a{
+    color:yellow;
+    font-weight: bold;
+    text-decoration: none;
+
+}
+a:hover{
+    text-decoration: underline;
+    color:blue;
+
+
+}
+
+/*for a div thing*/
+.page-content{
+    width:85%;
+    background-color:aquamarine;
+    max-width: 1000px;
+    margin: 0 auto;
+    border: 8px solid blue;
+    padding: 16px;
+
+
+}
+.Rumi-Mya{
+    margin: 0 auto;
+}
+.site-header{
+    background-color: #355c7d;
+    padding: 32px;
+
+}
+selector{
+    property: value;
+
+}
+.coworkers{
+    color: yellow;
+    background-size: cover;
+    background-image: url("https://media.cnn.com/api/v1/images/stellar/prod/191111144441-03-highest-mountains-world-photos-restricted.jpg?q=w_2500,h_1406,x_0,y_0,c_fill");
+    background-repeat: repeat;
+}
